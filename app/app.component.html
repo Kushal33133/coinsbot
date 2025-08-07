@@ -1,0 +1,6 @@
+<div *ngFor="let coin of coins" class="coin-card">
+  <img [src]="coin.image" alt="{{coin.name}}" width="32" />
+  <strong>{{ coin.name }} ({{ coin.symbol | uppercase }})</strong>
+  <p>Price: ${{ coin.current_price }}</p>
+  <p>Market Cap: ${{ coin.market_cap }}</p>
+</div>
